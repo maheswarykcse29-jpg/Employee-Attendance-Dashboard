@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Attendance Dashboard</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="container">
+<h1>Employee Attendance Dashboard</h1>
+<form id="attendanceForm">
+<input type="number" id="id" placeholder="Employee ID" required>
+<input type="text" id="name" placeholder="Employee Name" required>
+<input type="text" id="department" placeholder="Department" required>
+<input type="number" id="working" placeholder="Working Days" required>
+<input type="number" id="present" placeholder="Present Days" required>
+<input type="number" id="leave" placeholder="Leave Days" required><br><br>
+<button type="submit">Submit</button>
+</form>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Attendance %</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="tableBody">
+</tbody>
+</table>
+</div>
+<script src="index.js"></script>
+</body>
+</html>
